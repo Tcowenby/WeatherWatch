@@ -42,11 +42,6 @@ def make(safe=1.0):
     img.paste(shadow, (0, 0), shadow)
     d = ImageDraw.Draw(img, 'RGBA')
     cloud(d, 0, 0, (245, 248, 255, 255))
-    # privacy shield on cloud
-    bx, by, bw = cx + 30 * k, cy + 70 * k, 120 * k
-    pts = [(bx, by - bw), (bx + bw * 0.85, by - bw * 0.7), (bx + bw * 0.75, by + bw * 0.25), (bx, by + bw * 0.9), (bx - bw * 0.75, by + bw * 0.25), (bx - bw * 0.85, by - bw * 0.7)]
-    d.polygon(pts, fill=(40, 110, 220, 255))
-    d.line([(bx - bw * 0.35, by - bw * 0.05), (bx - bw * 0.05, by + bw * 0.28), (bx + bw * 0.42, by - bw * 0.35)], fill=(255, 255, 255, 255), width=int(26 * k), joint='curve')
     return img
 
 
