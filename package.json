@@ -1,0 +1,13 @@
+{
+  "name": "weatherwatch",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WeatherWatch: private, accurate local weather for your iPhone Home Screen.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "serve": "node scripts/serve.js",
+    "icons": "python3 scripts/make-icons.py"
+  }
+}
