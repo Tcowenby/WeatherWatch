@@ -1,7 +1,7 @@
 // Service worker: the app itself works offline. Weather data is never cached
 // here (the app keeps its own last forecast on the phone), and requests to
 // other servers pass straight through untouched.
-const VERSION = 'ww-v1';
+const VERSION = 'ww-v2';
 const SHELL = [
   './', 'index.html', 'styles.css', 'manifest.webmanifest',
   'js/app.js', 'js/api.js', 'js/icons.js', 'js/main-view.js', 'js/map-view.js', 'js/privacy.js', 'js/store.js', 'js/units.js', 'js/wx.js',
