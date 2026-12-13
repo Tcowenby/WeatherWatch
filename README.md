@@ -82,9 +82,10 @@ The workflow in `.github/workflows/deploy.yml` tests the app and publishes the `
 
 One-time setup:
 
-1. **GitHub Pages needs a public repository** on a free account. Private repositories need GitHub Pro or higher. The code contains no secrets or personal data, so making the repository public is safe. Use *Settings › General › Danger Zone › Change visibility*.
-2. *Settings › Pages › Build and deployment › Source:* choose **GitHub Actions**.
-3. Push to `main`, or run the workflow from the *Actions* tab. The address will be `https://<your-username>.github.io/weatherwatch/`.
+1. *Settings › Pages › Build and deployment › Source:* choose **GitHub Actions**.
+2. Push to `main`, or run the workflow from the *Actions* tab. The address will be `https://<your-username>.github.io/weatherwatch/`.
+
+The repository can stay **private** on a paid GitHub plan (Pro, Team or Enterprise). On a free plan, Pages only works for public repositories. Either way, the published site can be opened by anyone with the link. It holds no personal data, because your location, places and settings live only on your phone.
 
 ## Development
 
